@@ -1,0 +1,10 @@
+{
+  "name": "ULTRA AI OS",
+  "short_name": "ULTRA",
+  "description": "Personal AI operating environment",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080812",
+  "theme_color": "#101024",
+  "orientation": "any"
+}
